@@ -140,7 +140,7 @@ const Signup = () => {
                     {
                       !isLoading ? 
                       "Sign up"
-                      : "Signing up...Please wait"
+                      : "Signing up...Please wait a lil bit"
                     }
                   </button>
                 </p>

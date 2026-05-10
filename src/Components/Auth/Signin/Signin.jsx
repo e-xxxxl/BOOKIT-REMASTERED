@@ -70,7 +70,7 @@ const Signin = () => {
                             <p>
                                 Experience a range of beautifully designed rooms and suites that cater to all your needs. Each room is equipped with:
                             </p>
-                            <button className='btn'>Read More</button>
+                            <button className='btn'>Read Moree</button>
                         </div>
                     </div>
             
