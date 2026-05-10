@@ -35,7 +35,7 @@ const amount = 27787500;
 
  useEffect(() => {
     // Fetch hotels from the backend
-    fetch("https://bookit-app-vn3p.vercel.app/api/ekoRooms")
+    fetch("https://bookit-backend-flf0.onrender.com/api/ekoRooms")
       .then((response) => response.json())
       .then((data) => {
         setekoRooms(data);

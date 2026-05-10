@@ -49,7 +49,7 @@ const Dashboard = () => {
  }
   useEffect(() => {
     // Fetch hotels from the backend
-    fetch("https://bookit-app-vn3p.vercel.app/api/rooms")
+    fetch("https://bookit-backend-flf0.onrender.com/api/rooms")
       .then((response) => response.json())
       .then((data) => {
         setRooms(data);
@@ -59,7 +59,7 @@ const Dashboard = () => {
   }, []);
   useEffect(() => { 
     // Fetch hotels from the backend
-    fetch("https://bookit-app-vn3p.vercel.app/api/nestRooms")
+    fetch("https://bookit-backend-flf0.onrender.com/api/nestRooms")
       .then((response) => response.json())
       .then((data) => {
         setnestRooms(data);
@@ -69,7 +69,7 @@ const Dashboard = () => {
   }, []);
   useEffect(() => { 
     // Fetch hotels from the backend
-    fetch("https://bookit-app-vn3p.vercel.app/api/ekoRooms")
+    fetch("https://bookit-backend-flf0.onrender.com/api/ekoRooms")
       .then((response) => response.json())
       .then((data) => {
         setekoRooms(data);
@@ -81,7 +81,7 @@ const Dashboard = () => {
 
   useEffect(() => {
     // Fetch hotels from the backend
-    fetch("https://bookit-app-vn3p.vercel.app/api/hotels")
+    fetch("https://bookit-backend-flf0.onrender.com/api/hotels")
       .then((response) => response.json())
       .then((data) => {
         setHotels(data);

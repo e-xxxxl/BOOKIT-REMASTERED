@@ -11,7 +11,7 @@ const Signup = () => {
   const [isLoading, setIsLoading] = useState(false); // State to control loading
   const [isPasswordShow, setIsPasswordShow] = useState(false);
   
-  const url = "https://bookit-app-vn3p.vercel.app/user/signup"
+  const url = "https://bookit-backend-flf0.onrender.com/user/signup"
 
   const navigate = useNavigate();
 
